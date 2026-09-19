@@ -11,6 +11,7 @@ bot.start(async (ctx) => {
 	await trackEvent(ctx, 'bot_start');
 
 	await ctx.reply(getText('commands.start', ctx), { parse_mode: 'Markdown' });
+	await donation(ctx);
 });
 
 bot.help(async (ctx) => {
