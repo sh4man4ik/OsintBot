@@ -2,6 +2,8 @@
 
 OsintBot is a Telegram bot that helps you **find the information** you need using **advanced search operators**.
 
+[![Osint Telegram Bot](https://img.youtube.com/vi/w-xxF_mJGT8/maxresdefault.jpg)](https://youtu.be/w-xxF_mJGT8)
+
 # How does it work?
 
 Users build a query by adding keywords, searching by file type, or applying other filters. The algorithm transforms this input into a search string, uses the API to get Google search results, and returns relevant links.
