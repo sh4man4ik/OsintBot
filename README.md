@@ -2,6 +2,8 @@
 
 OsintBot is a Telegram bot that helps you **find the information** you need using **advanced search operators**.
 
+[![Website for spam bots in Kahoot](https://img.youtube.com/vi/EnN0tAQ805o/maxresdefault.jpg)](https://youtu.be/EnN0tAQ805o)
+
 # How does it work?
 
 Users build a query by adding keywords, searching by file type, or applying other filters. The algorithm transforms this input into a search string, uses the API to get Google search results, and returns relevant links.
