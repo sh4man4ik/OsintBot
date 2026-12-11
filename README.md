@@ -1,6 +1,6 @@
 # What is it?
 
-OsintBot is a Telegram bot that helps you **find the information** you need using **advanced search operators**.
+OsintBot is a Telegram Bot that helps you **find the information** you need using **advanced search operators**.
 
 [![Osint Telegram Bot](https://img.youtube.com/vi/w-xxF_mJGT8/maxresdefault.jpg)](https://youtu.be/w-xxF_mJGT8)
 
